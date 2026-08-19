@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="contenedor-principal">
+        <h1>⩲ panel de control del sistema sistemoso ⩲</h1>
+    </div>
+    <div class="seccion-formulario">
+        <!--FORM 1: REGISTRO DE USER-->
+        <div class="tarjeta-formulario">
+            <h2>1. registro de users</h2>
+            <form action="php/registrar.php" method="post">
+                <div class="grupo-campo">
+                    <label>nombre del user: </label>
+                    <input type="text" name="txt_usuario" required placeholder="ejemplo: max martinez">
+                </div>
+
+                <div class="grupo-campo">
+                    <label>contraseña: </label>
+                    <input type="password" name="txt_contrasena" required placeholder="****">
+                </div>
+
+                <button type="submit" name="btn_registrar_usuario" class="btn-enviar">registrar user</button>
+            </form>
+        </div>
+
+        <!-- FORM 2: ALTA DE PRODUCTO -->
+         <DIV class="tarjeta-formulario">
+            <h2>2. alta de productos</h2>
+            
+         </DIV>
+    </div>
+</body>
+</html>
